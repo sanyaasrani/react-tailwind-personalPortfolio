@@ -52,7 +52,7 @@ export const About = () => {
 
   <p>
     Alongside development, I have strong problem-solving skills and a solid
-    foundation in Data Structures and Algorithms. I have solved 400+ problems
+    foundation in Data Structures and Algorithms. I have solved 500+ problems
     on LeetCode and consistently work on improving my logical thinking and
     coding efficiency. I also hold a CodeChef rating of 830, reflecting my
     commitment to competitive programming and continuous learning.

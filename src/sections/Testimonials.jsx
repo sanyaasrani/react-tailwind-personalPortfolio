@@ -3,7 +3,7 @@ import { Trophy, Code, Star } from "lucide-react";
 const codingStats = [
   {
     icon: Trophy,
-    title: "300+",
+    title: "500+",
     subtitle: "LeetCode Problems",
     description: "Solved problems across arrays, graphs, DP & more",
   },

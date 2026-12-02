@@ -2,6 +2,28 @@ import { Github,  ArrowUpRight } from "lucide-react";
 import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 
 const projects = [
+    
+{
+    title: "NetWatch",
+    description:
+      "Real-time network traffic analyzer and intrusion detection system that captures TCP/UDP packets, detects suspicious activities like port scanning, and generates live security alerts.",
+    image: "/Projects/netwatch.png",
+    tags: ["Python", "Scapy", "React", "Node.js", "Express.js", "Socket.IO", "MongoDB","Vercel", "Render"],
+    link: "https://netwatch-frontend-nine.vercel.app",
+    github: "https://github.com/sanyaasrani/NetWatch",
+},
+
+
+{
+    title: "AI Interview Preparation Platform",
+    description:
+      "AI-powered interview preparation platform that analyzes resumes and generates personalized interview reports using Gemini AI, with secure authentication and PDF processing.",
+    image: "/Projects/ytGen-ai.jpeg",
+    tags: ["React", "Node.js", "Express.js", "MongoDB", "Gemini AI", "JWT", "Multer", "PDF Parsing","Vercel", "Render"],
+    link: "https://yt-genai-two.vercel.app/",
+    github: "https://github.com/sanyaasrani/YT_GENAI",
+},
+
     {
         title: "HealthCare website",
         description:
